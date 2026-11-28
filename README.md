@@ -116,6 +116,7 @@ It is intended as a simplified implementation for learning and experimentation a
 
 ## 👨‍💻 Authors
 Doaa Badwan and Batoul Zaq
+** for extra info there is a full report about the process
 Developed as a Java project for studying:
 
 
