@@ -115,7 +115,7 @@ This project was developed for educational purposes to demonstrate the fundament
 It is intended as a simplified implementation for learning and experimentation and **should not be considered a production-ready authentication system**.
 
 ## 👨‍💻 Authors
-
+Doaa Badwan and Batoul Zaq
 Developed as a Java project for studying:
 
 
